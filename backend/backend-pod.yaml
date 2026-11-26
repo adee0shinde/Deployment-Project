@@ -7,6 +7,6 @@ metadata:
 spec:
   containers:
     - name: backend
-      image: adee0shinde/backend:latest
+      image:  adee0shinde/easycrud2-jenkins:backend
       ports:
         - containerPort: 80
